@@ -30,3 +30,4 @@ NLP及知识图谱wiki
 # 应用案例
 ## 智能机器人
 * 图灵机器人: http://www.turingapi.com
+* 思知-AI机器人开放平台：https://console.ownthink.com/
