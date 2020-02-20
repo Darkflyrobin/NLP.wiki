@@ -18,7 +18,10 @@ NLP及知识图谱wiki
 * 开源平台: https://github.com/zjunlp/deepke
 
 ### 关系抽取
+* 原理介绍: https://blog.csdn.net/u012736685/article/details/97616693
+
 ### 事件抽取
+* 原理介绍：https://blog.csdn.net/u012736685/article/details/97758492
 
 ## 图数据库
 * Neo4j Graph Platform：https://neo4j.com/
