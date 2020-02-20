@@ -13,9 +13,12 @@ NLP及知识图谱wiki
 
 # 知识图谱
 ## 知识抽取
-* 知识抽取-实体及关系抽取: https://blog.csdn.net/u010955999/article/details/82862346
 * 介绍: https://blog.csdn.net/TgqDT3gGaMdkHasLZv/article/details/101572478
+* 知识抽取-实体及关系抽取: https://blog.csdn.net/u010955999/article/details/82862346
 * 开源平台: https://github.com/zjunlp/deepke
+
+### 关系抽取
+### 事件抽取
 
 ## 图数据库
 * Neo4j Graph Platform：https://neo4j.com/
